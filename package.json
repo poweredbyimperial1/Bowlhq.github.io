@@ -1,0 +1,22 @@
+{
+  "name": "reelcrate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ReelCrate — a fast, self-hosted Instagram downloader for public reels, photos, carousels and IGTV.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "share": "node scripts/share.mjs",
+    "setup": "node scripts/setup.mjs",
+    "update:ytdlp": "node scripts/setup.mjs --force",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "archiver": "^8.0.0"
+  }
+}
